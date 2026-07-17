@@ -1,8 +1,10 @@
-# TOEFL Flow
+# TOEFL Flow MVP
 
 <div align="center">
 
-A minimalist, AI-powered personal tool for upgrading English from B2 to C1/C2 level, designed for TOEFL preparation. Powered entirely by a local Ollama instance with zero backend dependencies.
+AI-assisted rapid MVP built in Windsurf to solve a personal TOEFL preparation problem.
+
+The goal of this project was to validate a product idea and build a usable local-first tool as quickly as possible, rather than demonstrate frontend engineering expertise.
 
 [React](https://img.shields.io/badge/React-18.3.1-61DAFB?style=for-the-badge&logo=react&logoColor=white)
 [Vite](https://img.shields.io/badge/Vite-5.3.4-646CFF?style=for-the-badge&logo=vite&logoColor=white)
